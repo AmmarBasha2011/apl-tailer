@@ -1,20 +1,20 @@
 {
-  "name": "tailer",
-  "package": "tailer",
-  "version": "1.0.0",
-  "title": "مكتبة tailer — مكتبة tailer للغة APL للغة APL",
-  "description": "مكتبة tailer للغة APL. كلمات عربية للغة APL تلف حزمة tailer.",
-  "entry": "tailer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tailer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tailer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tailer"
+ "name": "tailer",
+ "package": "tailer",
+ "version": "1.0.0",
+ "title": "مكتبة tailer للغة APL",
+ "description": "مكتبة tailer للغة APL. كلمات عربية للغة APL تلف حزمة tailer.",
+ "entry": "tailer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tailer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tailer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tailer"
 }
