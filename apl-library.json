@@ -3,7 +3,7 @@
  "package": "tailer",
  "version": "1.0.0",
  "title": "مكتبة tailer للغة APL",
- "description": "مكتبة tailer للغة APL. كلمات عربية للغة APL تلف حزمة tailer.",
+ "description": "متابعة نموّ الملفات سطرًا بسطر بأسماء عربية: المواضع والبحث.",
  "entry": "tailer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
